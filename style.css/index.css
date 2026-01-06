@@ -7,10 +7,9 @@
 body {
   background-color:white;
   color: #333;
-  line-height: 1.6;
 }
 
- header {
+header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -62,7 +61,9 @@ nav a:hover {
 #about h2 {
   margin-bottom: 20px;
 }
-
+/* #about p{
+  font-size: small;
+} */
 
 #projects {
   padding: 40px 20px;
@@ -138,7 +139,7 @@ footer a:hover {
   font-size: 28px;
 }
 
-/* Container like projects */
+
 .skills-container {
   display: flex;
   flex-wrap: wrap;
@@ -146,7 +147,7 @@ footer a:hover {
   gap: 25px;
 }
 
-/* Skill card */
+
 .skill-box {
   background: #ffffff;
   width: 280px;
@@ -154,13 +155,10 @@ footer a:hover {
   border-radius: 12px;
   box-shadow: 0 8px 18px rgba(0,0,0,0.1);
 }
-/* Title */
 .skill-box h3 {
   color: #d14c7b;
   margin-bottom: 15px;
 }
-
-/* List */
 .skill-box ul {
   list-style: none;
   padding: 0;
